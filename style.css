@@ -62,3 +62,29 @@ body{
                      margin: 15px 0; 
                      border: 3px solid var(--primary-color);
                      }
+
+                     /* Skills display using CSS Grid (Lesson 6 requirement) */ 
+                     .skills-grid { 
+                        display: grid; /* CSS Grid container */ 
+                        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                         gap: 15px;
+                          list-style: none;
+                          margin-top: 15px;
+                         }
+                        .skill-item { 
+                            background-color: var(--card-bg);
+                             padding: 15px;
+                              text-align: center;
+                               border-radius: 8px;
+                                font-weight: 500; 
+                                cursor: pointer; 
+                                transition: transform 0.2s ease, background-color 0.2s ease; 
+                            }
+                            
+                           .skill-item:hover { 
+                            transform: translateY(-3px);
+                         } 
+                         .skill-item.active { 
+                            background-color: var(--primary-color); 
+                            color: #ffffff;
+                         } 
