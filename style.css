@@ -1,0 +1,26 @@
+/* Universal box-sizing reset &amp; base font styling  */
+*{ 
+    box-sizing: border-box;
+     margin: 0; 
+     padding: 0; 
+}
+
+:root{
+    --bg-color:#ffffff;
+    --text-color:#222222;
+    --primary-color:#0066cc;
+    --card-bg:#f4f4f4;
+    --border-color:#e0e0e0;
+    
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    transition: background-color 0.3s ease, color 0.3s ease;
+ }
