@@ -8,5 +8,13 @@
         const isDarkMode = document.body.classList.contains('dark-mode');
          themeToggleBtn.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
        })});
-       
+      
+       // Session 2 Lesson 10 &amp; 11: Arrays, Objects, &amp; DOM manipulation
+        const skillItems = document.querySelectorAll('.skill-item');
+        
+        skillItems.forEach((item) => {
+             item.addEventListener('click', () => {
+                 item.classList.toggle('active'); 
+                });
+             });
          
