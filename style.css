@@ -49,3 +49,16 @@ body{
          nav a:hover {
              text-decoration: underline; 
             }
+
+            /* About section styling (Lesson 6 Box Model &amp; Spacing) */
+             section { 
+                margin-bottom: 40px;
+             } 
+             #about img {
+                 width: 150px;
+                  height: 150px;
+                   border-radius: 50%;
+                    object-fit: cover;
+                     margin: 15px 0; 
+                     border: 3px solid var(--primary-color);
+                     }
